@@ -1,0 +1,18 @@
+{
+  "name": "high-performance-portfolio",
+  "version": "1.0.0",
+  "description": "Beau Whitman's high-performance portfolio site",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^4.16.19",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@astrojs/react": "^3.6.3"
+  }
+}
